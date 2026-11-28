@@ -19,7 +19,7 @@ Histograms) algorithm for identity recognition through a live webcam feed.
    labels each detected face with the person's name if the model recognizes 
    them with sufficient confidence.
 
-**Setup
+**Setup to start with
 1. Install dependencies:
    pip install -r requirements.txt
 2. Add face images inside `images/<person_name>/` — one folder per person, 
